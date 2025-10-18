@@ -1,0 +1,120 @@
+/* ---------- RESET MÍNIMO ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- VARIABLES ---------- */
+:root {
+    --bg-claro: #163b3b;      /* fondo general */
+    --bg-card:  #ffffff;      /* fondo de tarjetas / tabla */
+    --txt-oscuro: #000000;    /* texto principal */
+    --txt-medio:  #f8f4f4;    /* texto secundario */
+    --acento:   #003366;      /* azul marino formal */
+    --borde:    #dddddd;
+    --error:    #b00020;
+    --exito:    #006e1a;
+}
+
+/* ---------- BASE ---------- */
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    background-color:  #073f31;
+    color: var(--txt-oscuro);
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+/* ---------- NAVEGACIÓN ---------- */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--txt-medio);
+    font-weight: 600;
+    transition: color .2s;
+}
+
+nav a:hover {
+    color: var(--acento);
+}
+
+/* ---------- BOTONES ---------- */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    padding: .6rem 1.2rem;
+    font-weight: 600;
+    background: var(--acento);
+    color: #fff;
+    transition: background .2s;
+}
+
+button:hover {
+    background: #002244;
+}
+
+/* ---------- FORMULARIO ---------- */
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    max-width: 700px;
+    margin-bottom: 2.5rem;
+}
+
+form input {
+    padding: .75rem 1rem;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+}
+
+/* ---------- TABLA ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+}
+
+th, td {
+    padding: .9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--borde);
+}
+
+th {
+    font-weight: 700;
+    color: var(--txt-oscuro);
+}
+
+tr:hover {
+    background: var(--bg-claro);
+}
+
+img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 700px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+}
